@@ -1,0 +1,6 @@
+{
+  "name": "Leah — Bot brasileiro de Discord",
+  "description": "Landing page da Leah: boas-vindas, fofoca anônima, cartinhas, economia de estrelas, segurança e comandos divertidos para servidores brasileiros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
