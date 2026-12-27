@@ -17,7 +17,7 @@ export function FooterSection() {
           alt={ASSETS.footer.alt}
           loading="lazy"
           decoding="async"
-          className="block w-full h-auto aspect-[1493/640] object-cover select-none"
+          className="block w-full h-[240px] md:h-auto md:aspect-[1493/640] object-cover select-none"
         />
       </div>
 

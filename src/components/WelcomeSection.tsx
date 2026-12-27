@@ -151,8 +151,6 @@ export function WelcomeSection() {
 
               <p className="mt-4 pt-3 border-t border-navy/15 text-sm font-semibold text-navy/80 tabular-nums">
                 {footerMessage}
-                <span aria-hidden="true"> · </span>
-                <span>Exemplo</span>
               </p>
             </div>
           </div>

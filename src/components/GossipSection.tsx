@@ -137,7 +137,7 @@ export function GossipSection() {
                   id="cartinha-papel"
                   data-testid="letter-sheet"
                   aria-hidden={!isOpen}
-                  className={`envelope-sheet absolute inset-x-4 sm:inset-x-5 top-2 min-h-[188px] bg-[#FFFDF4] border-2 border-navy rounded-[10px] px-5 pt-4 pb-6 flex flex-col justify-between ${
+                  className={`envelope-sheet absolute inset-x-8 sm:inset-x-10 top-2 min-h-[188px] bg-[#FFFDF4] border-2 border-navy rounded-[10px] px-5 pt-4 pb-6 flex flex-col justify-between ${
                     isOpen
                       ? 'opacity-100 -translate-y-[78%] z-20'
                       : 'opacity-0 translate-y-4 z-10 pointer-events-none'

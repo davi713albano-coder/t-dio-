@@ -35,7 +35,7 @@ export function StickerFrame({
       loading={priority ? 'eager' : 'lazy'}
       decoding="async"
       style={style}
-      className={`${onDark ? 'sticker-loose-on-dark' : 'sticker-loose'} block h-auto aspect-square object-contain max-w-full select-none ${className}`}
+      className={`sticker-loose ${onDark ? 'sticker-loose-on-dark' : ''} block h-auto aspect-square object-contain max-w-full select-none ${className}`}
     />
   );
 }
